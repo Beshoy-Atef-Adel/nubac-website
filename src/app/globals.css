@@ -1,26 +1,171 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-navy-50: #E6EEF2;
+  --color-navy-100: #C0D4DE;
+  --color-navy-200: #96B7C8;
+  --color-navy-300: #6C9AB2;
+  --color-navy-400: #4D84A2;
+  --color-navy-500: #2E6E92;
+  --color-navy-600: #275F80;
+  --color-navy-700: #1E4D68;
+  --color-navy-800: #163C52;
+  --color-navy-900: #0F3D52;
+  --color-navy-950: #0A2E3D;
+
+  --color-brand-green-50: #E8F8F2;
+  --color-brand-green-100: #C5EDDE;
+  --color-brand-green-200: #9FE1C8;
+  --color-brand-green-300: #78D5B2;
+  --color-brand-green-400: #5BCCA1;
+  --color-brand-green-500: #16A573;
+  --color-brand-green-600: #128A60;
+  --color-brand-green-700: #0E6F4D;
+  --color-brand-green-800: #0A543A;
+  --color-brand-green-900: #063A28;
+
+  --color-offwhite: #F0F4F8;
+
+  --font-sans: "Inter", "Noto Sans Arabic", system-ui, sans-serif;
+  --font-heading: "Plus Jakarta Sans", "Noto Sans Arabic", system-ui, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-navy-950);
+  color: #F0F4F8;
+  font-family: var(--font-sans);
+}
+
+/* ─── Entrance animations ─── */
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fade-up 0.8s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-fade-in {
+  animation: fade-in 0.6s ease both;
+}
+
+.animate-slide-up {
+  animation: slide-up 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.delay-100 { animation-delay: 100ms; }
+.delay-200 { animation-delay: 200ms; }
+.delay-300 { animation-delay: 300ms; }
+.delay-400 { animation-delay: 400ms; }
+.delay-500 { animation-delay: 500ms; }
+.delay-600 { animation-delay: 600ms; }
+.delay-700 { animation-delay: 700ms; }
+
+/* ─── Scroll-reveal (IntersectionObserver driven) ─── */
+.reveal {
+  opacity: 0;
+  transform: translateY(32px);
+  transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* stagger children */
+.reveal-stagger > .reveal:nth-child(1) { transition-delay: 0ms; }
+.reveal-stagger > .reveal:nth-child(2) { transition-delay: 100ms; }
+.reveal-stagger > .reveal:nth-child(3) { transition-delay: 200ms; }
+.reveal-stagger > .reveal:nth-child(4) { transition-delay: 300ms; }
+
+/* ─── Ambient glow animation ─── */
+@keyframes glow-drift {
+  0%, 100% { transform: translate(0, 0) scale(1); opacity: 0.04; }
+  33% { transform: translate(30px, -20px) scale(1.1); opacity: 0.06; }
+  66% { transform: translate(-20px, 15px) scale(0.95); opacity: 0.03; }
+}
+
+.animate-glow-drift {
+  animation: glow-drift 12s ease-in-out infinite;
+}
+
+@keyframes glow-drift-reverse {
+  0%, 100% { transform: translate(0, 0) scale(1); opacity: 0.03; }
+  33% { transform: translate(-25px, 20px) scale(1.08); opacity: 0.05; }
+  66% { transform: translate(15px, -10px) scale(0.92); opacity: 0.02; }
+}
+
+.animate-glow-drift-reverse {
+  animation: glow-drift-reverse 15s ease-in-out infinite;
+}
+
+/* ─── Glassmorphism card ─── */
+.glass-card {
+  background: rgba(14, 47, 63, 0.5);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.glass-card:hover {
+  background: rgba(14, 47, 63, 0.65);
+  border-color: rgba(22, 165, 115, 0.25);
+  box-shadow:
+    0 8px 32px rgba(0, 0, 0, 0.3),
+    0 0 0 1px rgba(22, 165, 115, 0.1),
+    0 0 60px rgba(22, 165, 115, 0.06);
+}
+
+/* ─── Icon depth ─── */
+.icon-depth {
+  background: linear-gradient(135deg, rgba(22, 165, 115, 0.15), rgba(22, 165, 115, 0.05));
+  box-shadow:
+    inset 0 1px 1px rgba(255, 255, 255, 0.06),
+    0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* ─── Smooth scrollbar ─── */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-navy-700);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-navy-500);
 }

@@ -1,0 +1,209 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "careers": "Careers",
+    "contact": "Contact",
+    "consultation": "Free Consultation",
+    "language": "عربى"
+  },
+  "hero": {
+    "title": "Your Trusted Financial Partner",
+    "subtitle": "Pioneers in providing comprehensive accounting, financial, and consultancy services with the highest quality, in accordance with recognized international standards",
+    "cta": "Get a Free Consultation",
+    "secondary": "Explore Our Services",
+    "stat1Label": "Years of Experience",
+    "stat1Value": "50+",
+    "stat2Label": "Branches",
+    "stat2Value": "3",
+    "stat3Label": "Core Services",
+    "stat3Value": "4"
+  },
+  "services": {
+    "sectionLabel": "Our Services",
+    "title": "Comprehensive Financial Solutions for Your Growth",
+    "subtitle": "A complete suite of accounting, financial, and consultancy services designed to maximize profitability at minimum cost",
+    "learnMore": "Learn More",
+    "backToServices": "Back to Services",
+    "keyFeatures": "Key Features",
+    "whyChooseUs": "Why Choose NUBAC?",
+    "whyChooseDesc": "With over 50 years of combined experience, our team delivers precise, reliable, and compliant financial solutions tailored to your business needs.",
+    "getConsultation": "Get a Free Consultation",
+    "otherServices": "Explore Our Other Services",
+    "service1": {
+      "title": "Remote Financial Management",
+      "description": "We provide alternative remote financial management through a specialized team of experienced financial professionals in medical facility operations across Egypt and the Gulf",
+      "longDescription": "Our Remote Financial Management service provides a complete alternative to in-house financial departments. A dedicated team of seasoned financial professionals manages your accounting, reporting, and compliance remotely — delivering the same quality and oversight as an on-site team, at a fraction of the cost. We specialize in medical facility operations across Egypt and the Gulf region.",
+      "feature1": "Full-cycle accounting and bookkeeping managed remotely",
+      "feature2": "Monthly financial reports and performance dashboards",
+      "feature3": "Payroll processing, tax filings, and regulatory compliance",
+      "feature4": "Dedicated account manager with domain expertise",
+      "feature5": "Real-time access to financial data and reporting portals",
+      "feature6": "Cost savings of up to 60% compared to in-house teams"
+    },
+    "service2": {
+      "title": "Internal Control System Design",
+      "description": "Designing, monitoring, and evaluating internal control systems to ensure compliance with approved accounting policies and improve performance",
+      "longDescription": "We design, implement, and continuously monitor internal control systems that safeguard your assets, ensure regulatory compliance, and improve operational efficiency. Our frameworks are built on international standards and tailored to your organization's specific risk profile and industry requirements.",
+      "feature1": "Comprehensive risk assessment and control mapping",
+      "feature2": "Design of policies, procedures, and authorization matrices",
+      "feature3": "Ongoing monitoring and periodic evaluation of controls",
+      "feature4": "Compliance with international auditing standards",
+      "feature5": "Fraud prevention and asset protection frameworks",
+      "feature6": "Detailed reporting with actionable recommendations"
+    },
+    "service3": {
+      "title": "Feasibility Studies",
+      "description": "Preparing economic and technical feasibility studies for new projects to assess profitability and economic viability, and analyzing existing facilities",
+      "longDescription": "Our feasibility studies provide a thorough economic and technical analysis for new ventures, expansion plans, or existing facility assessments. We evaluate market conditions, financial projections, operational requirements, and risk factors to give you a clear, data-driven picture of your project's viability before you invest.",
+      "feature1": "Market analysis and competitive landscape assessment",
+      "feature2": "Detailed financial projections and ROI modeling",
+      "feature3": "Technical and operational requirements evaluation",
+      "feature4": "Risk identification and mitigation strategies",
+      "feature5": "Capital budgeting and funding structure recommendations",
+      "feature6": "Executive-ready reports with clear go/no-go guidance"
+    },
+    "service4": {
+      "title": "Tax Consultancy",
+      "description": "Providing specialized tax consultancy in accordance with Middle Eastern tax legislation, with representation before tax authorities",
+      "longDescription": "Our tax consultancy team provides specialized guidance on all aspects of Middle Eastern tax legislation. From strategic tax planning and compliance to representation before tax authorities, we ensure your business meets its obligations while optimizing its tax position. We stay current with every regulatory change so you don't have to.",
+      "feature1": "Strategic tax planning and optimization",
+      "feature2": "VAT, income tax, and withholding tax compliance",
+      "feature3": "Representation before tax authorities and dispute resolution",
+      "feature4": "Tax impact analysis for business decisions and transactions",
+      "feature5": "Regulatory updates and proactive compliance alerts",
+      "feature6": "Cross-border tax advisory for multinational operations"
+    }
+  },
+  "about": {
+    "sectionLabel": "About Us",
+    "title": "We Turn Your Plans Into Reality",
+    "description": "NUBAC is a pioneer in providing comprehensive accounting, financial, and consultancy services with the highest quality, in accordance with recognized international accounting and financial standards. We work to achieve your dreams and convert your plans into actions through providing advice, financial reports, and performance reports while monitoring workflow to generate profits and maximize client wealth.",
+    "learnMore": "Learn More About Us"
+  },
+  "whyUs": {
+    "sectionLabel": "Why NUBAC?",
+    "title": "A Trusted Partner for Your Business Success",
+    "expertise": {
+      "title": "Deep Expertise",
+      "description": "A full team of the best accounting and financial professionals with over fifty years of combined experience in medical sectors and multinational companies"
+    },
+    "security": {
+      "title": "Information Security",
+      "description": "A specialized information security team ensuring complete confidentiality and preventing any breach of financial and accounting data"
+    },
+    "savings": {
+      "title": "Cost Efficiency",
+      "description": "Delivering financial efficiencies through managing salaries, documentation, medical insurance, and administrative supplies at minimum cost"
+    }
+  },
+  "cta": {
+    "title": "Need Specialized Financial Consulting?",
+    "subtitle": "Contact us today and get a free consultation from our experts",
+    "button": "Contact Us Now"
+  },
+  "branches": {
+    "sectionLabel": "Our Branches",
+    "title": "Serving You From Three Locations",
+    "hq": {
+      "name": "Headquarters — Cairo",
+      "address": "Fifth Settlement, Fourth District, Building 520"
+    },
+    "zayed": {
+      "name": "Sheikh Zayed Branch",
+      "address": "Badr El Din Buildings, behind Mazar Mall, Building 98"
+    },
+    "haram": {
+      "name": "Haram Branch",
+      "address": "Faisal, Al-Shintnawy Street, Building 9"
+    }
+  },
+  "footer": {
+    "company": "Company",
+    "servicesTitle": "Services",
+    "contactTitle": "Contact Us",
+    "rights": "All rights reserved",
+    "tagline": "Your trusted financial partner — Pioneers in accounting, financial, and consultancy services"
+  },
+  "aboutPage": {
+    "sectionLabel": "About NUBAC",
+    "title": "Pioneers in Financial Excellence",
+    "intro": "NUBAC is a pioneer in providing comprehensive accounting, financial, and consultancy services with the highest quality, in accordance with recognized international accounting and financial standards.",
+    "mission": "Our Mission",
+    "missionDesc": "We work to achieve your dreams and convert your plans into actions through providing advice, financial reports, and performance reports while monitoring workflow to generate profits and maximize client wealth.",
+    "vision": "Our Vision",
+    "visionDesc": "To be the leading financial consultancy firm in the Middle East, setting the standard for excellence in accounting, auditing, and advisory services.",
+    "values": "Our Values",
+    "value1": "Integrity & Transparency",
+    "value1Desc": "We uphold the highest ethical standards in every engagement, ensuring complete transparency in all financial matters.",
+    "value2": "Excellence & Precision",
+    "value2Desc": "We deliver meticulous, high-quality work that meets international standards and exceeds client expectations.",
+    "value3": "Client Partnership",
+    "value3Desc": "We build lasting relationships by deeply understanding each client's unique needs and delivering tailored solutions.",
+    "experience": "50+",
+    "experienceLabel": "Years of Combined Experience",
+    "branches": "3",
+    "branchesLabel": "Branches Across Egypt",
+    "coreServices": "4",
+    "coreServicesLabel": "Core Service Lines"
+  },
+  "consultationPage": {
+    "sectionLabel": "Free Consultation",
+    "title": "Book Your Free Consultation",
+    "subtitle": "Fill out the form below and one of our financial experts will get back to you within 24 hours.",
+    "name": "Full Name",
+    "namePlaceholder": "Enter your full name",
+    "email": "Email Address",
+    "emailPlaceholder": "Enter your email address",
+    "phone": "Phone Number",
+    "phonePlaceholder": "+20 xxx xxx xxxx",
+    "service": "Service of Interest",
+    "servicePlaceholder": "Select a service",
+    "message": "Your Message",
+    "messagePlaceholder": "Tell us about your needs or questions...",
+    "submit": "Send Request",
+    "or": "Or reach us directly",
+    "whatsapp": "Chat on WhatsApp",
+    "emailUs": "Email Us",
+    "successTitle": "Request Sent!",
+    "successMessage": "Thank you for your interest. Our team will contact you within 24 hours."
+  },
+  "contactPage": {
+    "sectionLabel": "Contact Us",
+    "title": "Get in Touch",
+    "subtitle": "Have a question or need assistance? Reach out to us through any of the channels below.",
+    "hqTitle": "Headquarters — Cairo",
+    "hqAddress": "Fifth Settlement, Fourth District, Building 520",
+    "zayedTitle": "Sheikh Zayed Branch",
+    "zayedAddress": "Badr El Din Buildings, behind Mazar Mall, Building 98",
+    "haramTitle": "Haram Branch",
+    "haramAddress": "Faisal, Al-Shintnawy Street, Building 9",
+    "phone": "Phone",
+    "email": "Email",
+    "whatsapp": "WhatsApp",
+    "workingHours": "Working Hours",
+    "workingHoursValue": "Sunday – Thursday, 9:00 AM – 5:00 PM"
+  },
+  "careersPage": {
+    "sectionLabel": "Careers",
+    "title": "Join Our Growing Team",
+    "subtitle": "We're always looking for talented professionals who share our passion for financial excellence. NUBAC offers a dynamic work environment with opportunities for growth and development.",
+    "whyJoin": "Why Join NUBAC?",
+    "benefit1": "Professional Growth",
+    "benefit1Desc": "Continuous learning opportunities, professional certifications support, and a clear career development path.",
+    "benefit2": "Collaborative Culture",
+    "benefit2Desc": "Work alongside seasoned financial professionals in a supportive team environment that values every contribution.",
+    "benefit3": "Competitive Package",
+    "benefit3Desc": "Attractive compensation, medical insurance, and performance-based incentives that reward excellence.",
+    "noOpenings": "No Open Positions Currently",
+    "noOpeningsDesc": "We don't have any open positions at the moment, but we're always happy to hear from talented professionals.",
+    "sendCV": "Send Your CV",
+    "sendCVDesc": "Email your resume to join our talent pool for future opportunities."
+  },
+  "servicesPage": {
+    "sectionLabel": "Our Services",
+    "title": "Comprehensive Financial Solutions",
+    "subtitle": "A complete suite of accounting, financial, and consultancy services designed to maximize profitability at minimum cost."
+  }
+}
